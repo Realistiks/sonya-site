@@ -395,6 +395,10 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 18px); }
   line-height: 1.15;
   color: var(--ink);
 }
+.hero__note-body {
+  display: block;
+  margin-top: 14px;
+}
 
 .hero__lead { margin: 0 0 32px; }
 
