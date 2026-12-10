@@ -343,22 +343,50 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 18px); }
 
 .hero__grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.86fr);
-  gap: clamp(30px, 5vw, 78px);
-  align-items: end;
+  grid-template-columns: minmax(0, 1.24fr) minmax(0, 0.76fr);
+  gap: clamp(28px, 4vw, 62px);
+  align-items: center;
 }
 
 .hero__title { margin: 0 0 22px; }
 .hero__title .line { display: block; }
 
-.hero__note {
-  font-family: var(--serif);
-  font-size: clamp(20px, 2.1vw, 27px);
-  font-style: italic;
-  line-height: 1.35;
+.hero__role {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 16px;
+  font-family: var(--sans);
+  font-size: clamp(12px, 1.25vw, 16px);
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
   color: var(--ink-soft);
-  max-width: 30ch;
-  margin: 0 0 30px;
+}
+.hero__pipe {
+  display: block;
+  width: 30px;
+  height: 1px;
+  background: var(--accent);
+  flex: 0 0 auto;
+}
+
+.hero__note {
+  font-family: var(--sans);
+  font-size: clamp(15px, 1.22vw, 17px);
+  line-height: 1.75;
+  color: var(--ink-soft);
+  margin: 26px 0 32px;
+  max-width: 100%;
+}
+.hero__note-lead {
+  display: inline-block;
+  margin-bottom: 2px;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(24px, 2.5vw, 34px);
+  line-height: 1.15;
+  color: var(--ink);
 }
 
 .hero__lead { margin: 0 0 32px; }
@@ -493,10 +521,10 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 18px); }
   transition: max-height .45s var(--ease);
 }
 .faq__a-inner {
-  padding: 0 0 26px;
-  max-width: 74ch;
-  font-size: 15px;
-  line-height: 1.75;
+  padding: 0 0 28px;
+  max-width: 72ch;
+  font-size: clamp(16.5px, 1.28vw, 18px);
+  line-height: 1.72;
   color: var(--ink-soft);
 }
 .faq__a-inner p { margin: 0; }
@@ -539,8 +567,9 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 18px); }
   font-size: 15px;
   line-height: 1.7;
   color: var(--ink-soft);
-  max-width: 46ch;
+  max-width: 100%;
 }
+.nowrap { white-space: nowrap; }
 .card__link { align-self: flex-start; margin-top: auto; }
 
 /* ---------------- band / cta ---------------- */
@@ -605,6 +634,11 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 18px); }
 .page-head { padding: clamp(46px, 6vw, 86px) 0 clamp(26px, 3vw, 40px); }
 .page-head h1 { font-size: clamp(40px, 6.6vw, 84px); }
 .page-head .lead { margin-top: 20px; }
+.plan-intro {
+  max-width: 74ch;
+  font-size: clamp(16px, 1.25vw, 18px);
+  line-height: 1.8;
+}
 
 .filters {
   position: sticky;
@@ -942,6 +976,11 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 18px); }
 
 @media (max-width: 760px) {
   :root { --header-h: 64px; }
+
+  .nowrap { white-space: normal; }
+  .hero__note br { display: none; }
+  .hero__note-lead { display: block; margin-bottom: 6px; }
+  .hero__pipe { display: none; }
   .brand__name { font-size: 21px; }
   .brand__sub { font-size: 8.5px; }
 

@@ -104,8 +104,8 @@
       });
     });
 
-    var initial = new URL(window.location.href).searchParams.get("cat") || "all";
-    if (!filters.some(function (f) { return f.dataset.filter === initial; })) initial = "all";
+    var initial = new URL(window.location.href).searchParams.get("cat") || "portrait";
+    if (!filters.some(function (f) { return f.dataset.filter === initial; })) initial = "portrait";
     applyFilter(initial, false);
   }
 
