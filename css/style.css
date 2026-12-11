@@ -607,6 +607,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 18px); }
   color: var(--accent);
   line-height: 1;
 }
+.review__stars--empty { visibility: hidden; }
 .review__name {
   margin: 10px 0 2px;
   font-family: var(--serif);
