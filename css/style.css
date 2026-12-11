@@ -596,7 +596,10 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 18px); }
 }
 .review__photo img {
   width: 100%;
+  aspect-ratio: 1 / 1;
   height: auto;
+  object-fit: cover;
+  object-position: 50% 32%;
   border-radius: 2px;
   background: var(--paper-2);
 }

@@ -6,7 +6,12 @@ tools/
 *.zip
 /.pytest_cache/
 
-# сканы отзывов
+# исходники отзывов
 /добавь отзыв.jpg
 /Переименуй Кирилл Богомолов на Елизавета.jpg
 /Ещё отзывы1.jpg
+/elina.jpg
+/ilya.jpg
+/kirill kolesnikov.jpg
+/liliya.jpg
+/liza.jpg
