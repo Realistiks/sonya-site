@@ -579,6 +579,54 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 18px); }
 .nowrap { white-space: nowrap; }
 .card__link { align-self: flex-start; margin-top: auto; }
 
+/* ---------------- reviews ---------------- */
+
+.reviews {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(26px, 3.2vw, 48px) clamp(28px, 4vw, 64px);
+}
+.review {
+  display: grid;
+  grid-template-columns: 142px minmax(0, 1fr);
+  gap: clamp(16px, 1.8vw, 24px);
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  align-items: start;
+}
+.review__photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+  background: var(--paper-2);
+}
+.review__stars {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  color: var(--accent);
+  line-height: 1;
+}
+.review__name {
+  margin: 10px 0 2px;
+  font-family: var(--serif);
+  font-size: clamp(21px, 1.9vw, 26px);
+  line-height: 1.15;
+}
+.review__date {
+  margin: 0 0 12px;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.review__text {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+
 /* ---------------- band / cta ---------------- */
 
 .band {
@@ -994,6 +1042,9 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 18px); }
   .brand__sub { font-size: 8.5px; }
 
   .cards { grid-template-columns: 1fr; gap: 34px; }
+
+  .reviews { grid-template-columns: 1fr; gap: 26px; }
+  .review { grid-template-columns: 104px minmax(0, 1fr); }
 
   .gallery { columns: 2; column-gap: 10px; }
   .gallery figure { margin-bottom: 10px; }

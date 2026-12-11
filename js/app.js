@@ -178,7 +178,7 @@
 
       if (!name || !contact) {
         if (result) {
-          result.innerHTML = "<b>Заполните, пожалуйста, имя и контакт</b> — так я смогу ответить.";
+          result.innerHTML = "<b>Заполните, пожалуйста, имя и контакт</b> - так я смогу ответить.";
           result.classList.add("is-open");
         }
         return;
@@ -197,7 +197,7 @@
       lastRequest = text;
       if (result) {
         result.innerHTML =
-          "<b>Заявка готова.</b> Отправьте её мне в Telegram или ВКонтакте — я отвечу и подтвержу дату.<br><br>" +
+          "<b>Заявка готова.</b> Отправьте её мне в Telegram или ВКонтакте - я отвечу и подтвержу дату.<br><br>" +
           "<span class=\"form-result__text\" style=\"white-space:pre-line\">" +
           text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;") +
           "</span><br>" +
